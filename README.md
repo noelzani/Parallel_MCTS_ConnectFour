@@ -100,12 +100,6 @@ This project demonstrates:
 - Performance optimization
 - GUI application development
 
-## Authors
-
-- Noel Zani
-- Nikol Dalipi
-- Alesia Dardha
-- Suada Terolli
 
 ## License
 
